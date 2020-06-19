@@ -1,0 +1,124 @@
+/*
+azul oscuro #063559;
+azul claro  #1882A5;
+blanco      #FFFFFF;
+rosa        #D8476B;
+negro       #000000;
+*/
+
+/*
+HEADER  
+*/
+
+header{
+  margin-top: 50px;
+  background-image: url("../img/img_index/header.jpg");
+  font-weight: bolder;
+}
+
+header h1{
+  font-size: 40px;
+}
+
+header h1 span{
+  font-size: 30px;
+  color: #1882A5;
+}
+
+
+/*
+SECTION
+*/
+
+section{
+  padding-top: 50px;
+  padding-right: 100px;
+  padding-left: 100px;
+  box-sizing: border-box;
+}
+
+section h1{
+  font-size: 40px;
+  color: #D8476B;
+}
+
+section div{
+  width: 325px;
+  height: 50px;
+  margin: 20px; 
+  padding-bottom: 300px;
+  background-color: #1882A5;
+  color: #063559;
+  text-align: justify;
+  transition: .5s;
+  border-radius: 50px;
+}
+
+#elementos{
+  background-color: transparent;
+  height: 500px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+section div div:hover{
+  color: #000000;
+  text-shadow: 2px 2px 2px #D8476B;
+}
+
+section div img{
+  width: 100px;
+  height: 50px;
+  text-align: center;
+}
+
+section div h2{
+  color: #FFFFFF;
+}
+
+#redireccion{
+  font-size: 30px;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+}
+
+#redireccion a{
+  background-color: #D8476B;
+  color: #000000;
+}
+
+/*
+FOOTER
+*/
+
+footer{
+  background-image: url("../img/img_principal/azul2.jpg");
+  width: 100%;
+  height: 300px;
+  bottom: 0px;
+}
+
+footer div{
+  width: 300px;
+  color: #FFFFFF;
+  display: inline-grid;
+  padding: 30px;
+  margin: 30px;
+}
+
+.title{
+  font-size: 17px;
+}
+
+.info{
+  font-size: 14px;
+}
+
+footer div a{
+  color: #FFFFFF;
+  font-size: 18px;
+}
+
+

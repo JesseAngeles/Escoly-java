@@ -1,0 +1,56 @@
+header{
+	font-size: 50px;
+	font-weight: bolder;
+	margin-top: 70px;
+	width: 100%;
+	color: #D8476B;
+}
+
+span{
+	font-size: 20px;
+	margin-left: 10%;
+	color: #063559;
+}
+
+h5{
+	width: 1000px;
+	margin-left: 25%;
+	font-size: 25px;
+}
+
+input{
+	color: #063559;
+	width: 20em;
+	height: 25px;
+	font-size: 20px;
+	margin-left: 30%;
+	font-weight: bolder;
+}
+
+#pass{
+	width: 10em;
+	letter-spacing: 15px;
+}
+
+#btn{
+	width: 16em;
+	height: 40px;
+	background-color: #000000;
+	color: #D8476B;
+	font-weight: bolder;
+	border-radius: 50px;
+}
+
+#btn:hover{
+	background-color:#D8476B;
+	color: #000000;
+}
+
+input:invalid:required {
+  border: 2px dashed red;
+}
+
+
+input:valid {
+  border: 2px solid black;
+}

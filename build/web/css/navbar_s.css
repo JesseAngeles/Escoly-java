@@ -1,0 +1,133 @@
+body{
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: bold;
+  background-image: url("../img/img_principal/rosa.jpg");
+  margin: 0;
+  padding: 0;
+  text-align: justify;
+  background-color: transparent;
+}
+
+/*
+BARRA DE NAVEGACION
+*/
+
+nav{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background-color: #063559;
+  padding: 0 100px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.5s;
+}
+
+ul{
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+ul li{
+  list-style: none;
+}
+
+
+nav ul a{
+  font-size: 18px;
+}
+
+ul li a{
+  color: #FFFFFF;
+  padding: 0 20px;
+  font: 1em; 
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul a:hover{
+  color: #D8476B;
+}
+
+.brand{
+  font-size: 2.4em;
+  color: #FFFFFF;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: Garamond;
+}
+
+/**/
+
+section{
+  padding-top: 150px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+div.container{
+  margin-left: 5%;
+  margin-right: 5%;
+  margin-bottom: 50px;
+  width: 90%;
+  height: 130px;
+  background-color: white;
+}
+
+div#header{
+  width: 100%;
+  height: 20px;
+  text-align: center;
+  padding: 10px;
+  color: #FFFFFF;
+  background-color: #063559;
+  font-size: 20px;
+}
+
+div#section{
+  font-size: 20px;
+  width: 100%;
+  height: 35px;
+  padding-top: 10px;  
+  text-align: left;
+  color: #000000;
+  background-color: #1882A5;
+}
+
+div#footer{
+  width: 100%;
+  height: 35px;
+  padding-top: 10px;
+  text-align: left;
+  background-color: #1882A5;
+}
+
+#btn{
+  margin-left: 50px;
+  margin-right: 50px;
+  font-size: 20px;
+  border: solid;
+  border-color: #000000;
+  border-radius: 10px;
+  padding: 5px;
+  text-decoration: none;
+  color: #000000;
+  background-color: #D8476B;
+}
+
+#btn:hover{
+  color: #D8476B;
+  background-color: #000000;
+}
+
+h2{
+  font-size: 20px;
+}
+
+header{
+  font-size: 30px;
+}
